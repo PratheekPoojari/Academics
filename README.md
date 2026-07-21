@@ -1,3 +1,17 @@
-# Academics
+# Digital Image Processing(D.I.P)
 
-Lab work and academic exercises for BCA coursework, organized by subject.
+- `program1.py` — Reads an image(college logo, .jpg format), renders it to the screen in color and grayscale.
+- `program2.py` — Reads an image, renders the image, it's downsized version(by 50%), grayscale version, quantized version,
+                  and then the original, resized and quantized all side by side.
+
+# Machine Learning(M.L)
+
+- `AdaBoostClassifier.py` — Demonstrates AdaBoost using decision tree algorithm.
+- `BaggingClassifier.py` — Demonstartes Bagging using decision tree algorithm.
+- `GaussianMixtureModel.py` — Displays the graph of 3 clusters('Before using GMM', 'Initial Random assignment' and 'After using GMM').
+- `RandomForestClassifier.py` — Demonstrates the working of Random Forest Algorithm.
+- `VotingClassifier.py` — Demonstrates the best model among Decision Tree, KNN and Naive Baiyes for Hard Voting.
+
+# Natural Language Processing(N.L.P)
+
+- Yet to begin.
