@@ -1,8 +1,14 @@
 # Digital Image Processing(D.I.P)
 
-- `program1.py` — Reads an image(college logo, .jpg format), renders it to the screen in color and grayscale.
-- `program2.py` — Reads an image, renders the image, it's downsized version(by 50%), grayscale version, quantized version,
-                  and then the original, resized and quantized all side by side.
+- `ArithematicOperations.py` — Takes two images as input, and then performs arithematic operations such as Addition, Subtraction and Mean Calculation using OpenCV's
+                               'cv2.add()', 'cv2.subtract()', 'cv2.mean()' functions. Displays the images and the results of addition and subtraction.
+- `DCT.py` — Applies Discrete Cosine Transform to an image, converting it to frequency domain image. Then reconstructs the image, and displays all 3 images
+             ('Original Image', 'DCT frequency image' and 'Reconstructed image').
+- `DFT.py` — Applies Discrete Fourier Transform to an image, converting it to frequency domain image, and then uses FFT to show the difference in the frequecy domain
+             image, with and without FFT. Displays all three images.
+- `Grayscale.py` — Reads an image(college logo, .jpg format), renders it to the screen in color and grayscale.
+- `SamplingQuantization` — Reads an image, renders the image, it's downsized version(by 50%), grayscale version, quantized version,
+                           and then the original, resized and quantized all side by side.
 
 # Machine Learning(M.L)
 
