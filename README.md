@@ -14,6 +14,8 @@
 
 - `AdaBoostClassifier.py` — Demonstrates AdaBoost using decision tree algorithm.
 - `BaggingClassifier.py` — Demonstartes Bagging using decision tree algorithm.
+- `GA_Operators_BinaryData.py` — Demonstrate Selection, CrossOver, and Mutation operations using simple 'BINARY BITS'.
+- `GA_RouteOptimization.py` — Demonstrate Selection, CrossOver, and Mutation operations using simple Route Optimization Delivery Robot.
 - `GaussianMixtureModel.py` — Displays the graph of 3 clusters('Before using GMM', 'Initial Random assignment' and 'After using GMM').
 - `RandomForestClassifier.py` — Demonstrates the working of Random Forest Algorithm.
 - `VotingClassifier.py` — Demonstrates the best model among Decision Tree, KNN and Naive Baiyes for Hard Voting.
