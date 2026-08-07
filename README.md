@@ -7,6 +7,9 @@
 - `DFT.py` — Applies Discrete Fourier Transform to an image, converting it to frequency domain image, and then uses FFT to show the difference in the frequecy domain
              image, with and without FFT. Displays all three images.
 - `Grayscale.py` — Reads an image(college logo, .jpg format), renders it to the screen in color and grayscale.
+- `LogTransformation.py` — Applies the Log Transformation to the given image. 
+- `NegativeTransformation.py` —  Gives us the 'Negative' of the input image.
+- `Power_Law_Transformation.py` — Applies Power Law Transformation to the image.
 - `SamplingQuantization` — Reads an image, renders the image, it's downsized version(by 50%), grayscale version, quantized version,
                            and then the original, resized and quantized all side by side.
 

@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 import time
 
 # Read image in grayscale
-img = cv2.imread(r"/mnt/DATA/Academics/bird.jpg", 0)
+img = cv2.imread(r"/mnt/DATA/Academics/swallow.jpg", 0)
 
 # Pad image to optimal DFT size
 rows, cols = img.shape
