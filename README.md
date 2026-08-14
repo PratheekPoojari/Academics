@@ -25,6 +25,8 @@
 - `Distance Measures` — Implemented KNN to find distance using 'Euclidean distance measure' and 'Manhattan distance measure'.
 - `Reinforcement Learning` — Simulates an agent, learning through reward and penalty system. Robot vaccum cleaner used as an example
 - `Q Learning` — Demonstrates the use of Q learning in finding the optimal path in a 'Grid Environment'.
+- `Single Layer Perceptron` — Demonstrates the Use of a Single Layer Perceptron 
+- `Multi Layer Perceptron` — Demonstrates the use of Multi Layer Perceptron and 'Scaling' to achieve optimal results.
 
 # Natural Language Processing(N.L.P)
 
